@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://solimansorks.github.io/sitemap.xml
