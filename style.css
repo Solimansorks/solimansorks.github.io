@@ -66,7 +66,7 @@ img{max-width:100%;height:auto;display:block}
 }
 .bar-nav{display:flex;gap:26px;justify-self:end}
 .bar-nav a{
-  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;
   color:var(--ink-2);
   display:inline-flex;align-items:center;min-height:44px;padding:0 3px;
   border-bottom:1px solid transparent;
@@ -332,7 +332,7 @@ section{scroll-margin-top:80px}
   body{font-size:16px}
   .bar{grid-template-columns:1fr auto;height:auto;padding-top:12px;padding-bottom:12px;gap:6px 12px}
   .bar-loc{display:none}
-  .bar-nav{gap:18px;grid-column:1 / -1;justify-self:start}
+  .bar-nav{gap:14px;grid-column:1 / -1;justify-self:start}
   .hero{padding-top:44px}
   .hero h1{max-width:22ch}
   .hero-cols{grid-template-columns:1fr;gap:18px}
