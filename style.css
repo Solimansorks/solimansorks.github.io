@@ -189,6 +189,11 @@ section{scroll-margin-top:80px}
   font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;
   color:var(--muted);line-height:1.7;
 }
+.proj-line{
+  margin-top:16px;max-width:56ch;padding-left:14px;
+  border-left:2px solid var(--accent);
+  font-size:15.5px;line-height:1.5;color:var(--ink);
+}
 
 .proj-shot img{
   border:1px solid var(--rule);
@@ -293,6 +298,10 @@ section{scroll-margin-top:80px}
   max-width:24ch;
   text-wrap:balance;
 }
+.contact-note{
+  margin-top:16px;font-size:15px;line-height:1.6;color:var(--muted);
+}
+
 .contact-links{
   display:flex;flex-wrap:wrap;gap:14px 30px;
   margin-top:clamp(26px,3.4vw,38px);
